@@ -264,5 +264,12 @@
     "pos": "DEL",
     "habilidad": 8,
     "fisico": 8
+  },
+  {
+    "id": 40,
+    "nombre": "Carli ARQ",
+    "pos": "ARQ",
+    "habilidad": 7,
+    "fisico": 9
   }
 ]
